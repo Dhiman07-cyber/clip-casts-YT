@@ -1,0 +1,21 @@
+{
+  "metaTitle": "Clips-Cast-YT Changelog",
+  "metaDescription": "New features, improvements, and fixes in Clips-Cast-YT, from Twitch and Kick clipping to hosted pricing and the editor.",
+  "ogTitle": "Clips-Cast-YT changelog",
+  "ogDescription": "What changed in Clips-Cast-YT for people using the product. Newest updates first.",
+  "eyebrow": "Product updates",
+  "title": "Changelog",
+  "intro": "What changed for people using Clips-Cast-YT. The newest updates are first.",
+  "hostedApp": "Hosted App",
+  "startClipping": "Start clipping",
+  "relatedChange": "Related change {label}",
+  "viewOnGitHub": "View the changelog on GitHub",
+  "discordUpdates": "Get updates on Discord",
+  "discordDescription": "Opt in to a ping when new release notes go live.",
+  "categories": {
+    "new": "New",
+    "improved": "Improved",
+    "fixed": "Fixed",
+    "underTheHood": "Under the hood"
+  }
+}
