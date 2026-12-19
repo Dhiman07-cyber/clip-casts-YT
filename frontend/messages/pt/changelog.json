@@ -1,0 +1,21 @@
+{
+  "metaTitle": "Novidades do Clips-Cast-YT",
+  "metaDescription": "Novos recursos, melhorias e correções do Clips-Cast-YT, do recorte na Twitch e na Kick aos preços e ao editor.",
+  "ogTitle": "Novidades do Clips-Cast-YT",
+  "ogDescription": "O que mudou no Clips-Cast-YT para quem usa o produto. As atualizações mais recentes vêm primeiro.",
+  "eyebrow": "Atualizações",
+  "title": "Novidades",
+  "intro": "O que mudou para quem usa o Clips-Cast-YT. As atualizações mais recentes vêm primeiro.",
+  "hostedApp": "App hospedado",
+  "startClipping": "Comece a criar clipes",
+  "relatedChange": "Alteração relacionada {label}",
+  "viewOnGitHub": "Ver o changelog no GitHub",
+  "discordUpdates": "Receba novidades no Discord",
+  "discordDescription": "Ative os avisos quando publicarmos novas notas de versão.",
+  "categories": {
+    "new": "Novo",
+    "improved": "Melhorado",
+    "fixed": "Corrigido",
+    "underTheHood": "Nos bastidores"
+  }
+}

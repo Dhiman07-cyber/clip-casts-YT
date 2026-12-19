@@ -1,0 +1,428 @@
+{
+  "shell": {
+    "home": "Home",
+    "blog": "Blog",
+    "blogNav": "Blog navigation",
+    "allArticles": "All articles",
+    "startClipping": "Start clipping",
+    "breadcrumbNav": "Breadcrumb",
+    "byline": "By Clips-Cast-YT · Updated <date>{when}</date> · {readingTime}",
+    "updated": "Updated <date>{when}</date>",
+    "inThisArticle": "In this article",
+    "faqHeading": "Frequently asked questions",
+    "faq": "FAQ",
+    "startAria": "Start with Clips-Cast-YT",
+    "ctaTitle": "Try it on one recording you know well.",
+    "ctaBody": "Use the hosted app, or run the same open-source code on your own machine.",
+    "getSource": "Get the source",
+    "keepReading": "Keep reading"
+  },
+  "index": {
+    "metaTitle": "Clips-Cast-YT Blog | AI Video Clipping Guides",
+    "metaDescription": "Practical guides, product comparisons, and creator workflows for turning long-form video into social-ready shorts with Clips-Cast-YT.",
+    "ogTitle": "Clips-Cast-YT Blog",
+    "ogDescription": "Guides and comparisons for AI video clipping, auto captions, vertical reframing, and short-form video workflows.",
+    "hostedApp": "Hosted App",
+    "startClipping": "Start Clipping",
+    "creatorGuides": "Creator Guides",
+    "tryHosted": "Try hosted Clips-Cast-YT",
+    "heading": "Practical guides for turning long videos into better shorts.",
+    "intro": "Comparisons, workflows, and editing advice for creators who want a repeatable clipping workflow, cleaner captions, and more control over their video pipeline.",
+    "readArticle": "Read article",
+    "openSource": "Open source",
+    "openSourceClipping": "Open-source clipping",
+    "moreGuides": "More clipping guides",
+    "productGuides": "Product guides"
+  },
+  "clipscast-vs-opusclip": {
+    "title": "Clips-Cast-YT vs OpusClip: A Sourced Comparison",
+    "description": "Clips-Cast-YT vs OpusClip compared on deployment, pricing model, watermarks, model choice, and workflow, with a source linked for every claim.",
+    "eyebrow": "OpusClip Comparison",
+    "category": "Comparison",
+    "readingTime": "7 min read",
+    "summary": "A side-by-side of what each product documents, where the two differ, and which one fits your workflow.",
+    "breadcrumb": "Clips-Cast-YT vs OpusClip",
+    "notCovered": "Not covered by the sources below",
+    "toc": {
+      "verdict": "Short answer",
+      "comparison": "Side by side",
+      "pricing": "Pricing model",
+      "choose-clipscast": "When Clips-Cast-YT fits",
+      "choose-opusclip": "When OpusClip fits",
+      "test": "Run your own test",
+      "sources": "Sources",
+      "faq": "FAQ"
+    },
+    "faqs": {
+      "0": {
+        "question": "Is Clips-Cast-YT better than OpusClip?",
+        "answer": "It depends on what you need. Clips-Cast-YT is the stronger fit if you want source access, self-hosting, or your own choice of AI models. OpusClip is the stronger fit if you want a managed product with a free tier to try. We don't claim either produces better clips, because we haven't run a controlled test that would support that."
+      },
+      "1": {
+        "question": "Does Clips-Cast-YT add a watermark?",
+        "answer": "No. Clips-Cast-YT's rendering pipeline has no watermark step, in the hosted app or a self-hosted install. OpusClip's help center says free-plan exports can include an OpusClip watermark."
+      },
+      "2": {
+        "question": "Does hosted Clips-Cast-YT have a free plan?",
+        "answer": "No. The hosted app requires a Pro or Creator subscription to process videos. For noncommercial use, and for individual creators posting to their own channels, the free route is self-hosting, where there are no plan limits; you pay only for your own infrastructure and any AI providers you configure."
+      },
+      "3": {
+        "question": "Which one is faster or makes better clips?",
+        "answer": "We haven't published a controlled test of speed or clip quality, so we don't make that claim. Results depend on your videos and settings; the fair-test steps on this page show how to compare them on your own content."
+      }
+    },
+    "intro": "OpusClip helped define AI clipping: upload a long video, get short vertical clips back. Clips-Cast-YT does the same job as an open-source project you can use hosted or run yourself. This comparison sticks to what each product documents. Clips-Cast-YT claims link to our source code. OpusClip claims link to OpusClip's own help center. Where a source doesn't cover something, the table says so rather than guessing.",
+    "introNote": "This page doesn't rate clip quality, caption accuracy, or processing speed. To compare those, see <test>how to run your own test</test>.",
+    "verdict": {
+      "heading": "The short answer",
+      "clipscast": "<strong>Choose Clips-Cast-YT</strong> if you want to self-host, inspect or modify the code, pick your own AI models (including fully local ones), or export without a watermark.",
+      "opusclip": "<strong>Choose OpusClip</strong> if you want a managed product you never have to deploy, and want to start on a free plan."
+    },
+    "comparison": {
+      "heading": "Side by side",
+      "caption": "Clips-Cast-YT and OpusClip comparison with sources",
+      "area": "Area",
+      "footnote": "“Not covered by the sources below” means the cited OpusClip help-center articles don't address it. It doesn't mean OpusClip lacks the feature. Check <site>opus.pro</site> for anything not listed here."
+    },
+    "rows": {
+      "deployment": {
+        "label": "How you run it",
+        "clipscast": "Hosted app, iOS app, or self-hosted with <compose>Docker Compose</compose>",
+        "opusclip": "Hosted service"
+      },
+      "source": {
+        "label": "Source code",
+        "clipscast": "Public, <license>Clips-Cast-YT Noncommercial Source License</license>"
+      },
+      "pricing": {
+        "label": "Pricing model",
+        "clipscast": "Hosted: monthly plans with a fixed number of videos. Self-hosted: no plan limits.",
+        "opusclip": "Plans with credits for processing minutes, plus a free plan (<plans>help center</plans>)"
+      },
+      "watermark": {
+        "label": "Watermark",
+        "clipscast": "None; the <pipeline>render pipeline</pipeline> has no watermark step",
+        "opusclip": "Free-plan exports can include one (<watermark>help center</watermark>)"
+      },
+      "models": {
+        "label": "AI model choice",
+        "clipscast": "OpenAI, Google, Anthropic, OpenRouter, or local Ollama (<config>config</config>)"
+      },
+      "transcription": {
+        "label": "Transcription",
+        "clipscast": "AssemblyAI, local Whisper, or YouTube captions"
+      },
+      "automation": {
+        "label": "Automation",
+        "clipscast": "REST API with per-user keys and an <mcp>MCP server</mcp>"
+      }
+    },
+    "pricing": {
+      "heading": "Pricing model: credits vs. plans vs. your own infrastructure",
+      "p1": "OpusClip's <plans>plans and credits article</plans> describes paid plans that use credits for processing minutes, plus a free plan. Its <watermark>watermark article</watermark> says free-plan exports can carry an OpusClip watermark. Plan prices and credit amounts change, so check OpusClip's current pricing page instead of relying on numbers copied into a blog post.",
+      "p2": "Clips-Cast-YT offers two routes. The hosted app has <pro>{proName}</pro> at ${proPrice}/month for {proLimit} hours of video in 720p and <scale>{scaleName}</scale> at ${scalePrice}/month for {scaleLimit} hours in 1080p, with yearly billing at two months free. There is no free hosted plan; processing requires a subscription. The self-hosted route is free software with no plan limits. You pay for the server and any AI APIs you configure, and the <guide>self-hosting guide</guide> shows a fully local setup with no per-request AI fees."
+    },
+    "chooseClipsCast": {
+      "heading": "When Clips-Cast-YT is the better fit",
+      "li1": "<strong>You need control over where video goes.</strong> Self-hosting keeps the app, database, and rendered clips on your infrastructure. With Whisper and Ollama, transcription and clip selection run locally too.",
+      "li2": "<strong>You have a large back catalog.</strong> Self-hosted installs have no monthly video cap. Throughput depends on your hardware and provider limits.",
+      "li3": "<strong>You want to change how clips are chosen.</strong> The selection prompt, scoring, caption templates, and rendering are all in the repository.",
+      "li4": "<strong>You're building clipping into another tool.</strong> API keys, a REST API, and an MCP server let scripts and AI agents create and download clips."
+    },
+    "chooseOpusclip": {
+      "heading": "When OpusClip is the better fit",
+      "li1": "<strong>You don't want to operate anything.</strong> Self-hosting means managing Docker, provider keys, updates, and backups.",
+      "li2": "<strong>You want to try before paying.</strong> OpusClip documents a free plan (with a possible watermark). Hosted Clips-Cast-YT has no free tier.",
+      "li3": "<strong>You rely on features not covered here.</strong> If a specific OpusClip workflow matters to you, confirm it on opus.pro and test whether Clips-Cast-YT covers it before switching."
+    },
+    "test": {
+      "heading": "How to run your own fair test",
+      "intro": "The comparison that matters most is one on your own content:",
+      "li1": "Pick two or three recordings that represent your channel: one easy (single speaker), one hard (multiple speakers, screen shares).",
+      "li2": "Run each through both tools with default settings, and note the time from submission to finished clips.",
+      "li3": "Shuffle the clips and review them without knowing which tool made each. Score whether each clip makes sense without context, has a clear hook, frames the speaker correctly, and has accurate captions.",
+      "li4": "Count the edits each clip needs before you'd post it. Editing time is a cost the subscription price doesn't show.",
+      "demo": "Want to see Clips-Cast-YT output first? The <demo>demo page</demo> shows real clips next to links to the original timestamps."
+    },
+    "sources": {
+      "heading": "Sources",
+      "opus": "OpusClip help center: <plans>Plans and credits</plans> and <watermark>Watermark</watermark>. Plans can change; confirm current details on <site>opus.pro</site>.",
+      "clipscast": "Clips-Cast-YT: <repo>public repository</repo>, including <compose>docker-compose.yml</compose>, <config>configuration docs</config>, and <billing>billing rules</billing>. Hosted prices are from the pricing section of clipscast.app."
+    }
+  },
+  "self-host-clipscast-docker": {
+    "title": "How to Self-Host Clips-Cast-YT with Docker Compose",
+    "description": "Self-host Clips-Cast-YT, the open-source AI video clipper: requirements, .env setup, a fully local Whisper + Ollama option, first-run checks, and a production checklist.",
+    "eyebrow": "Self-Hosting Guide",
+    "category": "Guide",
+    "readingTime": "9 min read",
+    "summary": "A practical walkthrough of the repository's Docker Compose stack: what each service does, which keys you need, how to run without cloud AI, and what to harden before production.",
+    "breadcrumb": "Self-host Clips-Cast-YT",
+    "toc": {
+      "stack": "What you run",
+      "requirements": "Requirements",
+      "install": "Install",
+      "local": "Fully local AI",
+      "verify": "Verify",
+      "production": "Production checklist",
+      "upgrade": "Upgrades & backups",
+      "faq": "FAQ"
+    },
+    "faqs": {
+      "0": {
+        "question": "Is self-hosted Clips-Cast-YT free?",
+        "answer": "Clips-Cast-YT allows noncommercial self-hosting and forks, and individual creators can self-host it to make clips for their own monetized channels. Companies, agencies, client work, and paid hosting require prior written permission from Yves Computer Company LLC. You still pay for your own hardware or server, and for any cloud transcription or LLM usage you configure. A Whisper + Ollama setup avoids per-request AI fees but needs enough local compute."
+      },
+      "1": {
+        "question": "Can Clips-Cast-YT run without any cloud AI services?",
+        "answer": "Yes, for clip analysis. Set TRANSCRIPTION_PROVIDER=whisper to transcribe locally and LLM=ollama:<model> to select clips with a local model. Downloading YouTube links still needs internet access; uploaded files do not. Optional B-roll uses the Pexels API."
+      },
+      "2": {
+        "question": "Do I need a GPU?",
+        "answer": "No. The .env.example template sets BACKEND_CPU_ONLY=true, which installs CPU-only PyTorch. CPU-only Whisper transcription is slower than a cloud API, so long videos take longer on modest hardware."
+      },
+      "3": {
+        "question": "Does it work on Apple Silicon?",
+        "answer": "Yes, with a caveat: the backend and worker images run as linux/amd64 under emulation. BACKEND_CPU_ONLY=true avoids NVIDIA downloads, but it does not enable Apple GPU acceleration."
+      },
+      "4": {
+        "question": "How do I keep my instance private?",
+        "answer": "Create your account, then set DISABLE_SIGN_UP=true and recreate the frontend container. Compose binds every port to 127.0.0.1, so nothing is public until you add a reverse proxy."
+      }
+    },
+    "intro": "Clips-Cast-YT is the open-source AI video clipper behind the hosted app at clipscast.app. The same repository ships a Docker Compose stack you can run on a laptop, a home server, or a VPS. This guide follows that stack exactly as it exists in the <repo>repository</repo>. Where a step depends on your provider or hardware, we say so instead of guessing.",
+    "introChoice": "Prefer not to run infrastructure? The <hosted>hosted app</hosted> runs the same pipeline. Still deciding between tools? Read our <comparison>Clips-Cast-YT vs OpusClip comparison</comparison> first.",
+    "stack": {
+      "heading": "What you are running",
+      "lead": "<code>docker compose up</code> starts these containers, all defined in <compose>docker-compose.yml</compose>:",
+      "caption": "Services in the Clips-Cast-YT Docker Compose stack",
+      "service": "Service",
+      "role": "Role",
+      "port": "Host port",
+      "rows": {
+        "frontend": {
+          "role": "Next.js web app, auth, and API proxy",
+          "port": "FRONTEND_PORT (3107 in .env.example; 3001 if unset)"
+        },
+        "backend": {
+          "role": "FastAPI API; docs at /docs",
+          "port": "8000"
+        },
+        "worker": {
+          "role": "ARQ worker: download, transcribe, analyze, render",
+          "port": "none"
+        },
+        "postgres": {
+          "role": "PostgreSQL 15: users, tasks, clips",
+          "port": "none"
+        },
+        "redis": {
+          "role": "Redis 7: job queue and live progress",
+          "port": "6379"
+        },
+        "mcp": {
+          "role": "MCP server for AI clients (optional to keep running)",
+          "port": "9100"
+        }
+      },
+      "after": "Every published port is bound to <code>127.0.0.1</code>, so a fresh install is reachable only from the machine itself. Generated clips, uploads, Postgres, and Redis are stored in named Docker volumes, so they survive container restarts. If you don't use MCP, stop that container with <code>docker compose stop mcp</code>."
+    },
+    "requirements": {
+      "heading": "Requirements",
+      "li1": "<strong>Docker</strong> with Compose v2 (<code>docker compose</code>) or the standalone <code>docker-compose</code>, plus Git.",
+      "li2": "<strong>A transcription source</strong>, set with <code>TRANSCRIPTION_PROVIDER</code>: <code>assemblyai</code> (default, needs <code>ASSEMBLY_AI_API_KEY</code>), <code>whisper</code> (local, no key), or <code>youtube_captions</code> (YouTube links only).",
+      "li3": "<strong>An LLM for clip selection</strong>, set with <code>LLM=provider:model</code>: OpenAI, Google, Anthropic, OpenRouter (each needs its API key), or a local <code>ollama:</code> model.",
+      "li4": "<strong>Optional:</strong> <code>PEXELS_API_KEY</code> for B-roll overlays.",
+      "note": "The first image build downloads Python and Node dependencies. The <quickstart>quick start</quickstart> estimates 5–10 minutes; it varies with your connection and CPU."
+    },
+    "install": {
+      "heading": "Install with Docker Compose",
+      "clone": "1. Clone and create your environment file",
+      "labelTerminal": "terminal",
+      "providersHeading": "2. Pick providers in <code>.env</code>",
+      "providersBody": "The template defaults to <code>LLM=openrouter:anthropic/claude-sonnet-5.5</code>. Processing fails unless you set <code>OPENROUTER_API_KEY</code> or point <code>LLM</code> at a provider you have a key for. A minimal cloud setup looks like this:",
+      "labelEnv": ".env",
+      "secrets": "Generate each secret with <code>openssl rand -base64 32</code>. <code>SELF_HOST=true</code> (the default) keeps billing off and removes per-account generation limits.",
+      "build": "3. Build and start",
+      "open": "Open <code>http://localhost:3107</code>, create an account, and paste a YouTube, Twitch, or Kick link or upload a file. API docs are at <code>http://localhost:8000/docs</code>."
+    },
+    "local": {
+      "heading": "Option: fully local transcription and clip selection",
+      "intro": "To keep transcripts and analysis on your own hardware, combine local Whisper with an Ollama model:",
+      "worker": "The worker makes the Ollama calls from inside its container, so Ollama must be reachable from there, not just from your shell. How you get there depends on where Ollama runs:",
+      "desktopHeading": "Ollama on the host, with Docker Desktop (macOS, Windows)",
+      "desktop": "No extra setup. Docker Desktop forwards <code>host.docker.internal</code> to the host, so leave <code>OLLAMA_BASE_URL</code> empty and pull the model with <code>ollama pull gpt-oss:20b</code>.",
+      "linuxHeading": "Ollama on the host, with Docker Engine (Linux)",
+      "linux": "Compose maps <code>host.docker.internal</code> to the Docker bridge gateway, but Ollama listens only on <code>127.0.0.1</code> by default, so the worker's connection is refused. Make Ollama listen on all interfaces:",
+      "expose": "That also exposes port 11434 on your network interfaces. Ollama has no authentication, so block that port from outside the machine with your firewall. If your firewall filters traffic from Docker networks, also allow the containers to reach it.",
+      "containerHeading": "Ollama in its own container",
+      "container": "Add it to the stack with an override file, then point Clips-Cast-YT at the service name instead of the host:",
+      "labelOverride": "docker-compose.override.yml (merge into any override you already have)",
+      "labelEnvTerminal": ".env and terminal",
+      "whichever": "Whichever setup you choose, test from inside the worker before submitting a video. The check looks for <code>gpt-oss:20b</code> because that is the model in the example <code>LLM</code> value. If you chose another model, replace it with the exact name after <code>ollama:</code> in your <code>LLM</code> setting. Ollama lists a model pulled without a tag as <code>name:latest</code>, so use that form in the check.",
+      "ready": "<code>model ready</code> means the worker can reach Ollama and the model you searched for is installed. No output means either the connection failed or the model is missing, so rerun the command without the <code>grep</code> to see which. Smaller Whisper models trade accuracy for speed, and clip quality depends on the LLM. Compare a local model against a hosted one on a recording you know before switching your whole backlog."
+    },
+    "verify": {
+      "heading": "Verify the install",
+      "li1": "Create an account and submit a short video first, so a misconfiguration fails fast.",
+      "li2": "Confirm the task page shows progress updates. If it stays queued, check the worker logs.",
+      "li3": "Play and download a finished clip.",
+      "stuck": "Stuck tasks are usually a missing provider key or a worker that cannot reach Redis. The <guide>troubleshooting guide</guide> covers the common cases."
+    },
+    "production": {
+      "heading": "Production checklist",
+      "intro": "The Compose file is tuned for getting started. Before putting it on a public domain:",
+      "li1": "<strong>Build the production frontend.</strong> Compose defaults to the hot-reloading <code>development</code> target and mounts <code>frontend/src</code> into the container. Set <code>FRONTEND_BUILD_TARGET=runner</code> and <code>NODE_ENV=production</code> in <code>.env</code>, then drop the source mounts with the override below.",
+      "li2": "<strong>Terminate HTTPS at a reverse proxy</strong> (Caddy, nginx, Traefik) in front of the frontend port.",
+      "li3": "<strong>Expose the backend for uploads.</strong> With <code>BACKEND_AUTH_SECRET</code> set, browsers upload video files directly to <code>NEXT_PUBLIC_API_URL</code>. Point that at a public HTTPS backend URL, and add your frontend origin to <code>CORS_ORIGINS</code>.",
+      "li4": "<strong>Set your public origin everywhere:</strong> <code>NEXT_PUBLIC_APP_URL</code>, <code>BETTER_AUTH_URL</code>, and <code>CORS_ORIGINS</code>. <code>NEXT_PUBLIC_*</code> values are baked in at build time, so rebuild the frontend after changing them.",
+      "li5": "<strong>Change the database password.</strong> <code>docker-compose.yml</code> hardcodes <code>clipscast_password</code> in four places: <code>POSTGRES_PASSWORD</code> in the <code>postgres</code> service and <code>DATABASE_URL</code> in the <code>frontend</code>, <code>backend</code>, and <code>worker</code> services. Editing <code>POSTGRES_PASSWORD</code> in <code>.env</code> alone changes none of them. Override all four, as shown below.",
+      "li6": "<strong>Set <code>REDIS_PASSWORD</code></strong>; the Redis container enables AUTH when it is non-empty.",
+      "li7": "<strong>Close sign-ups</strong> with <code>DISABLE_SIGN_UP=true</code> if the instance is just for your team.",
+      "li8": "<strong>Review upload size limits:</strong> <code>MAX_VIDEO_UPLOAD_BYTES</code> (default 4 GB). Self-hosted installs have no video length limit.",
+      "labelReset": "docker-compose.override.yml (Compose v2.24+)",
+      "passwordIntro": "For the database password, put a new value in <code>POSTGRES_PASSWORD</code> in <code>.env</code>. Generate it with <code>openssl rand -hex 24</code>, because hex needs no escaping inside a URL. Then point all four settings at it in the same override file:",
+      "labelPassword": "docker-compose.override.yml (merge into any override you already have)",
+      "existing": "Postgres reads <code>POSTGRES_PASSWORD</code> only when it initializes an empty data volume. On an install that already has a database, changing that variable does not change the actual password. Rotate it inside Postgres first, using the same value as in <code>.env</code>. Then recreate the services so they use the new URLs:",
+      "labelExisting": "terminal (existing database)",
+      "docs": "<config>docs/configuration.md</config> lists every variable, and <setup>docs/setup.md</setup> covers custom ports and public URLs."
+    },
+    "upgrade": {
+      "heading": "Upgrades and backups",
+      "intro": "<code>init.sql</code> creates the schema only when the Postgres volume is first initialized. After that, nothing updates the schema automatically. If a new version adds files under <code>frontend/prisma/migrations</code> or <code>backend/migrations</code>, apply them yourself before you restart the app. New code running against the old schema fails on missing columns and tables. Back up first, and stop the app services so they don't pick up new code early. The development frontend hot-reloads mounted source.",
+      "apply": "Read each listed file, then apply it in a single transaction. Apply Prisma migrations in timestamp order and backend migrations in number order:",
+      "prisma": "A database created by <code>init.sql</code> has no Prisma migration history. Don't run <code>prisma migrate deploy</code> against it: Prisma would replay every migration from the first one and fail on tables that already exist. If you want Prisma to manage migrations from now on, first baseline it with",
+      "prismaAfter": ", but only for migrations whose changes are already in your schema. Prisma permanently skips any migration you mark as applied, even if its changes are missing.",
+      "volumes": "Back up the <code>clips</code> and <code>uploads</code> volumes too if you need to keep rendered videos. Never run <code>docker compose down -v</code> on an instance you care about: it deletes every volume, including the database.",
+      "customize": "Want to customize the output? Drop <code>.ttf</code> fonts into <code>backend/fonts/</code> and <code>.mp4</code> transitions into <code>backend/transitions/</code>. They appear in the app automatically. For automation, create an API key in Settings and use the <api>REST API</api> or the bundled MCP server."
+    }
+  },
+  "best-free-opusclip-alternative": {
+    "title": "Free OpusClip Alternative: Self-Hosting Costs and Tradeoffs",
+    "description": "Looking for a free OpusClip alternative? Understand what self-hosting Clips-Cast-YT costs, what you maintain, and when a paid hosted workflow is a better fit.",
+    "eyebrow": "OpusClip Alternative",
+    "category": "Comparison",
+    "readingTime": "6 min read",
+    "summary": "The Clips-Cast-YT source is free. This guide explains the hardware, provider costs, and maintenance behind a self-hosted clipping workflow so you can decide whether it fits.",
+    "lead": "A free OpusClip alternative can remove a subscription fee without removing the work of running the tool. Clips-Cast-YT gives you an open-source clipping application you can self-host. The practical question is whether operating it is a better use of your time than using a paid hosted service.",
+    "bestFor": "Best for",
+    "audience": {
+      "0": "Creators clipping YouTube videos into shorts",
+      "1": "Teams that prefer self-hosting",
+      "2": "Developers who want source-level control"
+    },
+    "openHosted": "Open hosted version",
+    "p1": "Separate three decisions before choosing a free clipping workflow: which editing capabilities you need, who runs the processing, and which services your configuration calls. A free source-code license answers only part of that question.",
+    "p2": "Clips-Cast-YT is a self-hosted option for creators and technical teams who want the application source, editable captions and framing, and control over their processing setup. Your costs can include hardware, storage, maintenance, and external transcription or AI usage. You can also <hosted>use hosted Clips-Cast-YT</hosted> on a paid plan if you prefer managed processing.",
+    "verdict": {
+      "heading": "Quick Verdict",
+      "body": "Self-host Clips-Cast-YT when control and customization justify maintaining the stack. Choose managed hosting when your priority is producing clips without operating infrastructure. Compare complete monthly costs, including your review and maintenance time."
+    },
+    "stats": {
+      "0": {
+        "label": "Cost",
+        "value": "Free source code"
+      },
+      "1": {
+        "label": "Workflow",
+        "value": "Long video to shorts"
+      },
+      "2": {
+        "label": "Control",
+        "value": "Self-hostable"
+      }
+    },
+    "why": {
+      "heading": "What “Free” Leaves for You to Pay",
+      "p1": "Estimate the source-video hours you expect to process each month. Add storage for originals and exports, compute time, backups, and any paid transcription or model calls. If you already own suitable hardware, those costs differ from renting a server just for clipping.",
+      "p2": "Include setup and recurring maintenance in that estimate. A local model can reduce external API usage while increasing demands on your machine. OpusClip documents its own plan, credit, and watermark rules; use those current sources when comparing the hosted option instead of assuming every free plan has the same limits."
+    },
+    "different": {
+      "heading": "What Makes Clips-Cast-YT Different",
+      "p1": "Clips-Cast-YT is not just a thin wrapper around a hosted editor. It is a complete open-source clipping app with a FastAPI backend, a Next.js frontend, background workers, transcription, AI scoring, face-aware vertical reframing, caption styling, and export presets.",
+      "p2": "That makes the tradeoff clear. You take on setup, but you gain ownership. You can inspect the code, adapt it to your workflow, and decide which hosted AI providers or local models to use. The <guide>self-hosting guide</guide> walks through the setup, including a fully local Whisper + Ollama option."
+    },
+    "compare": {
+      "heading": "Clips-Cast-YT vs OpusClip",
+      "body": "The summary below covers the essentials. For a row-by-row comparison with a source for every claim, read <comparison>Clips-Cast-YT vs OpusClip: a sourced comparison</comparison>."
+    },
+    "table": {
+      "feature": "Feature",
+      "rows": {
+        "0": {
+          "feature": "Free usage model",
+          "clipscast": "Open source and self-hostable with no plan limits. Your costs are your own compute and API keys. The hosted app is paid.",
+          "opusclip": "Free plan exists, but exports can include an OpusClip watermark."
+        },
+        "1": {
+          "feature": "Clip discovery",
+          "clipscast": "Transcribes long videos, scores segments, and surfaces promising short-form moments.",
+          "opusclip": "AI clipping workflow built for finding social-ready clips from long videos."
+        },
+        "2": {
+          "feature": "Vertical formatting",
+          "clipscast": "Face-centered 9:16 cropping, subtitles, and platform-ready exports.",
+          "opusclip": "Offers short-form exports and AI reframing for social platforms."
+        },
+        "3": {
+          "feature": "Control",
+          "clipscast": "Full source access, editable deployment, and no vendor lock-in.",
+          "opusclip": "Hosted product with managed workflows and subscription tiers."
+        }
+      }
+    },
+    "how": {
+      "heading": "How Clips-Cast-YT Works",
+      "steps": {
+        "0": "Paste a YouTube, Twitch, or Kick URL or upload a video.",
+        "1": "Clips-Cast-YT transcribes the source and finds candidate moments.",
+        "2": "AI scores clips for hook strength, engagement, value, and shareability.",
+        "3": "The editor creates vertical, captioned clips with face-aware framing.",
+        "4": "You export shorts for YouTube Shorts, TikTok, Instagram Reels, or other feeds."
+      }
+    },
+    "better": {
+      "heading": "When Clips-Cast-YT Is the Better Choice",
+      "body": "Self-hosted Clips-Cast-YT fits a team that can operate Docker services and wants to change the pipeline, select its providers, or integrate clipping with its own systems. Start with one familiar recording, verify the output, and measure the effort before committing a backlog."
+    },
+    "opus": {
+      "heading": "When OpusClip May Still Be Better",
+      "body": "OpusClip may still be the better fit if you want the convenience of a polished hosted service and do not want to think about deployment, infrastructure, model keys, queues, or maintenance."
+    },
+    "cta": {
+      "kicker": "Free if you self-host, paid plans if you don't",
+      "title": "Start clipping with Clips-Cast-YT.",
+      "selfHost": "Self-hosting guide",
+      "openApp": "Open app"
+    },
+    "faqs": {
+      "0": {
+        "question": "Is a self-hosted OpusClip alternative really free?",
+        "answer": "Clips-Cast-YT allows noncommercial self-hosting and forks, and individual creators can self-host it to make clips for their own monetized channels. Companies, agencies, client work, and paid hosting require prior written permission from Yves Computer Company LLC. You still provide compute, storage, maintenance, and any paid transcription or AI usage. Compare those costs with a hosted plan before deciding."
+      },
+      "1": {
+        "question": "Is Clips-Cast-YT completely free?",
+        "answer": "Self-hosting has no license fee or plan limits for noncommercial use or for individual creators, including on monetized channels. Companies, agencies, client work, and paid hosting require prior written permission from Yves Computer Company LLC. You still pay for your own infrastructure and any transcription or LLM provider you configure. The hosted app requires a paid plan."
+      },
+      "2": {
+        "question": "Does Clips-Cast-YT add a watermark?",
+        "answer": "No. Clips-Cast-YT's rendering pipeline has no watermark step, whether you use the hosted app or a self-hosted install."
+      }
+    },
+    "relatedHeading": "Related Clips-Cast-YT guides",
+    "sources": {
+      "heading": "Sources",
+      "body": "OpusClip plan and watermark notes are based on the official OpusClip help center: <plans>plans and credits</plans> and <watermark>watermark guidance</watermark>."
+    },
+    "toc": {
+      "label": "Article",
+      "verdict": "Quick verdict",
+      "comparison": "Comparison",
+      "faq": "FAQ"
+    },
+    "aside": {
+      "title": "Open-source control",
+      "body": "Use Clips-Cast-YT when you want the clipping workflow without handing every decision to a hosted platform."
+    }
+  }
+}
